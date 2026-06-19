@@ -1,0 +1,332 @@
+*{
+    margin:0px;
+    padding: 0px;;
+}
+body{
+  background-color: rgba(4, 4, 4, 0.964);
+}
+.header{
+    img{
+        width:1521px;
+        height:694.8px;
+        opacity: 0.7;
+    }
+    .navbar{
+        display: flex;
+        position: absolute;
+        top:25px;
+        left:100px;
+        .title{
+            margin-top:-15px;
+            font-size:55px;
+            color:red
+        }
+        #sel{
+            margin-left:750px;
+            background-color: rgb(30, 28, 28);
+            width:130px;
+            padding-top:5px;
+            padding-bottom:5px;
+            padding-left:35px;
+            height:35px;
+            color:white;
+            font-size:18px;
+            border-radius:5px;
+            padding-right:10px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        h4{
+            margin-left:10px;
+            border:1px solid red;
+            color:white;
+            background-color: red;
+            height:29.5px;
+            margin-top:-7px;
+            width:87px;
+            text-align: center;
+            padding-top:5px;
+            border-radius: 5px;
+        }
+        h4:hover{
+            transform:scale(1.05);
+        }
+        #sel,h4{
+            margin-top:8px;
+        }
+    }
+
+    .unlim{
+        position: absolute;
+        width:520px;
+        h1{
+            font-size:65px;
+            color:white;
+        }
+        p{
+            font-size:26px;
+            color:white;
+            margin-left:80px;
+        }
+        top:230px;
+        left:490px;
+    }
+    #rtw{
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        position: absolute;
+        top:420px;
+        left: 464px;
+        color:white;
+        font-size:18px;
+        margin-left:28px;
+    }
+    #mail1{
+        position: absolute;
+        top:451px;
+        width:300px;
+        height: 54px;
+        padding-left:19px;
+        background-color: rgba(21, 20, 20, 0.749);
+        border:1px solid rgba(21, 20, 20, 0.749);
+        border-radius: 5px;
+        left:463px;
+    }
+    #mail1:hover{
+        transform:scale(1.1);
+    }
+
+    h2{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border:1px solid red;
+        background-color: red;
+        border-radius: 5px;
+        width:200px;
+        height:43px;
+        text-align: center;
+        padding-top: 5px;
+        padding-bottom:7px;
+        color:white;
+        position: absolute;
+        top:448.9px;
+        left:820px;
+        padding-right:25px;
+
+    }
+    h2:hover{
+        transform:scale(1.05);
+    }
+}
+
+#tnow{
+    margin-left:150px;
+    font-size:25px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top:20px;
+    margin-bottom:25px;
+    color:white;
+}
+
+.moviecards{
+    border:1px solid black;
+    display: flex;
+    flex-wrap: wrap;
+    gap:30px;
+    margin-left:190px;
+    .card{
+        img{
+            width:179px;
+            height:298px;
+            border-radius:10px;
+        }
+    }
+    .card:hover{
+        transform:scale(1.05);
+    }
+}
+
+#moretojoin{
+    margin-top:40px;
+    margin-left:150px;
+    color:white;
+    font-size:25px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.cards{
+    margin-top:35px;
+    display: flex;
+    gap:15px;
+    margin-left:150px;
+    .geninfo{
+        box-shadow: 0.5px 0.5px 3px rgb(59, 45, 56);
+        background-color: rgb(32, 22, 33);
+        padding:20px;
+        h4{
+            color:white;
+            font-size:23px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            margin-bottom:10px;
+        }
+        p{
+            color:rgba(128, 128, 128, 0.848);
+            font-size:18px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        border:1px solid rgb(32, 22, 33);
+        border-radius:15px;
+        width:255px;
+        height:230px;
+    }
+}
+
+#faq{
+    margin-top:55px;
+    margin-left:150px;
+    font-size:25px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color:white
+}
+
+.faqcards{
+    margin-top:15px;
+    margin-left:129px;
+    .faqcard{
+        width:1250px;
+        border:1px solid rgba(125, 125, 125, 0.834);
+        background-color: gray;
+        margin:5px;
+        p{
+            color:white;
+            padding: 20px;
+            font-size:30px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+    }
+}
+
+.emailbox{
+    p{
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+    margin-top:48px;
+    p{
+        color:white;
+        font-size:18px;
+        margin-left:565px;
+        margin-bottom:13px;
+    }
+    #m2{
+        width:440px;
+        height:53px;
+        border-radius: 5px;
+        border:1px solid gray;
+        color:rgb(201, 199, 199);
+        background-color: rgba(0, 0, 0, 0.83);
+        padding-left:20px;
+        margin-left:480px;
+    }
+    #m2:hover{
+        transform:scale(1.01);
+    }
+    #box1{
+        font-size:25px;
+        background-color: red;
+        color:white;
+        border-radius:5px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border:1px solid red;
+        width:200px;
+        height:43px;
+        text-align: center;
+        padding-top: 5px;
+        padding-bottom:7px;
+        color:white;
+        position: absolute;
+        top:2200px;
+        left:950px;
+        padding-right: 28px;
+    }
+    #box1:hover{
+        transform:scale(1.01);
+    }
+}
+
+#call{
+   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+   font-size:17px;
+   margin-left:120px;
+   color:rgba(169, 167, 167, 0.814);
+}
+
+.bottom{
+    margin-top:25px;
+    .genq{
+        margin-left:120px;
+        display: flex;
+        flex-wrap: wrap;
+        gap:150px;
+    }
+    .con1,.con2,.con3,.con4{
+        width:120px;
+        a{
+            color:rgba(169, 167, 167, 0.814);
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        h1{
+            margin-bottom:10px;
+        }
+    }
+    .con3{
+        width:150px;
+    }
+
+    #sel2{
+        background-color: rgb(30, 28, 28);
+        margin-top:35px;
+        margin-left:120px;
+        width:130px;
+        padding-top:5px;
+        padding-bottom:5px;
+        padding-left:35px;
+        height:35px;
+        color:white;
+        font-size:18px;
+        border-radius:5px;
+        padding-right:10px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+
+    #ni,#capt{
+        margin-top:20px;
+        margin-left:115px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+    #ni{
+        color:rgb(195, 185, 185);
+        margin-top:25px;
+        margin-left:115px;
+        font-size: 15px;
+    }
+    #capt{
+        color:rgba(181, 178, 178, 0.705);
+        margin-bottom:70px;
+        font-size:15px;
+    }
+}
+
+#translate{
+    height:13px;
+    width:13px;
+    position:absolute;
+    left:1009px;
+    top:19.35px;
+}
+#translate1{
+    height:13px;
+    width:13px;
+    position:absolute;
+    top: 2482px;
+    left:135px;
+}
